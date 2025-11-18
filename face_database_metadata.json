@@ -1,0 +1,9 @@
+{
+    "test_user": {
+        "enrolled_at": "2025-11-17T10:49:20.111240",
+        "info": {
+            "name": "Test User",
+            "email": "test@example.com"
+        }
+    }
+}
